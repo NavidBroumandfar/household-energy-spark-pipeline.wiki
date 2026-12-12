@@ -1,5 +1,7 @@
 # Household Energy Spark Pipeline
 
+<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/household-energy-spark-pipeline/images/guide.png" alt="A home electricity reading with a gap in its timeline.">
+
 **How can 25,979 records have missing measurements while zero records go into quarantine?**
 
 The pipeline keeps a valid timestamped reading with a missing measurement and marks it for analysis. A malformed record follows a separate path. Treating a missing measurement as zero would change what the electricity usage figures mean.
